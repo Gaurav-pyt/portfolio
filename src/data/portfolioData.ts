@@ -74,7 +74,7 @@ I enjoy solving real-world problems through software development while continuou
     branch: "Computer Science Engineering",
     location: "Dehradun, India",
     email: "azadgaurav4@gmail.com",
-    github: "https://github.com",
+    github: "https://github.com/Gaurav-pyt/portfolio",
     linkedin: "https://linkedin.com",
     resumeUrl: "#resume-modal",
   },
