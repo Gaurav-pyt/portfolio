@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="blueText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="560" fill="url(#bgGrad)"/>
+
+  <!-- Ornate Border -->
+  <rect x="25" y="25" width="750" height="510" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="4" filter="url(#glow)"/>
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- Decorative Corner Accents -->
+  <path d="M 45 65 L 45 45 L 65 45" fill="none" stroke="#3B82F6" stroke-width="3"/>
+  <path d="M 755 65 L 755 45 L 735 45" fill="none" stroke="#3B82F6" stroke-width="3"/>
+  <path d="M 45 495 L 45 515 L 65 515" fill="none" stroke="#3B82F6" stroke-width="3"/>
+  <path d="M 755 495 L 755 515 L 735 515" fill="none" stroke="#3B82F6" stroke-width="3"/>
+
+  <!-- Header Branding -->
+  <text x="400" y="90" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="28" fill="#F3F4F6" letter-spacing="4">INTERNSELITE</text>
+  <text x="400" y="115" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="12" fill="#94A3B8" letter-spacing="3">CENTER FOR ARTIFICIAL INTELLIGENCE & EXCELLENCE</text>
+  
+  <line x1="200" y1="135" x2="600" y2="135" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Certificate Title -->
+  <text x="400" y="185" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="30" fill="url(#blueText)" letter-spacing="1">CERTIFICATE OF INTERNSHIP</text>
+  
+  <text x="400" y="225" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" fill="#CBD5E1">THIS IS PROUDLY PRESENTED TO</text>
+
+  <!-- Recipient Name -->
+  <text x="400" y="275" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="38" fill="#FFFFFF" letter-spacing="1">GAURAV HOODA</text>
+  <line x1="250" y1="290" x2="550" y2="290" stroke="#3B82F6" stroke-width="2"/>
+
+  <!-- Body Content -->
+  <text x="400" y="325" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#94A3B8">For successfully completing the intensive <tspan fill="#60A5FA" font-weight="700">Artificial Intelligence Internship</tspan></text>
+  <text x="400" y="350" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#94A3B8">demonstrating outstanding skills in Machine Learning, Live AI Project Architectures,</text>
+  <text x="400" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#94A3B8">and Practical Artificial Intelligence Development.</text>
+
+  <!-- Golden Seal -->
+  <circle cx="400" cy="440" r="32" fill="url(#goldGrad)" filter="url(#glow)"/>
+  <circle cx="400" cy="440" r="26" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <path d="M 400 422 L 405 434 L 418 434 L 407 442 L 411 454 L 400 446 L 389 454 L 393 442 L 382 434 L 395 434 Z" fill="#FFFFFF"/>
+
+  <!-- Signatures -->
+  <text x="160" y="475" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Program Director</text>
+  <line x1="100" y1="460" x2="220" y2="460" stroke="#64748B" stroke-width="1"/>
+  <text x="160" y="492" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#64748B">InternsElite Training Division</text>
+
+  <text x="640" y="475" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">Lead AI Mentor</text>
+  <line x1="580" y1="460" x2="700" y2="460" stroke="#64748B" stroke-width="1"/>
+  <text x="640" y="492" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#64748B">Verified Certificate ID: IE-AI-2025-GH</text>
+</svg>

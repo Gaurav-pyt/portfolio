@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#030712"/>
+  <rect x="20" y="20" width="760" height="440" rx="10" fill="#0B1120" stroke="rgba(59, 130, 246, 0.3)"/>
+  <circle cx="45" cy="42" r="6" fill="#EF4444"/>
+  <circle cx="65" cy="42" r="6" fill="#F59E0B"/>
+  <circle cx="85" cy="42" r="6" fill="#10B981"/>
+  <text x="400" y="46" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#60A5FA">gauravhooda.dev — AI Portfolio</text>
+
+  <!-- Hero preview -->
+  <text x="70" y="140" font-family="sans-serif" font-weight="800" font-size="32" fill="#FFFFFF">Gaurav Hooda</text>
+  <text x="70" y="180" font-family="sans-serif" font-weight="800" font-size="24" fill="#3B82F6">AI Agentic Developer</text>
+
+  <!-- Tech tags -->
+  <rect x="70" y="220" width="100" height="28" rx="14" fill="rgba(59,130,246,0.2)"/>
+  <text x="120" y="238" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#60A5FA">LangChain</text>
+
+  <rect x="180" y="220" width="100" height="28" rx="14" fill="rgba(139,92,246,0.2)"/>
+  <text x="230" y="238" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#A855F7">LangGraph</text>
+
+  <rect x="290" y="220" width="80" height="28" rx="14" fill="rgba(6,182,212,0.2)"/>
+  <text x="330" y="238" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#06B6D4">RAG</text>
+
+  <!-- Animated Node Graphic -->
+  <circle cx="600" cy="220" r="70" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="600" cy="220" r="45" fill="none" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="600" cy="220" r="12" fill="#3B82F6"/>
+</svg>

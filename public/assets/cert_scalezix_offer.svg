@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="560" fill="url(#bgGrad3)"/>
+  <rect x="25" y="25" width="750" height="510" rx="12" fill="none" stroke="url(#borderGrad3)" stroke-width="4" filter="url(#glow)"/>
+  <rect x="35" y="35" width="730" height="490" rx="8" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- Logo -->
+  <text x="70" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="28" fill="#3B82F6" letter-spacing="1">SCALEZIX VENTURES</text>
+  <text x="70" y="105" font-family="'Plus Jakarta Sans', sans-serif" font-weight="500" font-size="12" fill="#94A3B8">SCALEZIX VENTURES LLP • AI AGENTIC LABS</text>
+  <text x="730" y="105" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94A3B8">CONFIDENTIAL</text>
+
+  <line x1="70" y1="125" x2="730" y2="125" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="400" y="175" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="24" fill="#F3F4F6">INTERNSHIP OFFER & APPOINTMENT LETTER</text>
+
+  <!-- Details Box -->
+  <rect x="70" y="210" width="660" height="200" rx="8" fill="rgba(59, 130, 246, 0.08)" stroke="rgba(59, 130, 246, 0.2)" stroke-width="1"/>
+
+  <text x="95" y="245" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="15" fill="#60A5FA">Candidate Name:</text>
+  <text x="240" y="245" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="15" fill="#FFFFFF">Gaurav Hooda</text>
+
+  <text x="95" y="280" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="15" fill="#60A5FA">Designation:</text>
+  <text x="240" y="280" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="15" fill="#A855F7">AI Agentic Development Intern</text>
+
+  <text x="95" y="315" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="15" fill="#60A5FA">Tenure & Mode:</text>
+  <text x="240" y="315" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" fill="#CBD5E1">45 Days (Remote)</text>
+
+  <text x="95" y="350" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="15" fill="#60A5FA">Core Focus:</text>
+  <text x="240" y="350" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#CBD5E1">AI Agents, LangChain, LangGraph Workflows, RAG, OpenAI API</text>
+
+  <text x="70" y="445" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#94A3B8">Scalezix Ventures LLP is pleased to offer you this position based on your exceptional AI engineering skills.</text>
+
+  <!-- Signatures -->
+  <text x="70" y="495" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#E2E8F0">HR & Technical Hiring Team</text>
+  <text x="70" y="512" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#64748B">Scalezix Ventures LLP</text>
+
+  <text x="730" y="495" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#3B82F6">OFFER ACCEPTED</text>
+  <text x="730" y="512" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" fill="#64748B">Gaurav Hooda</text>
+</svg>
